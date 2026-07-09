@@ -14,8 +14,8 @@ export function LanguageToggle({ className = "" }: { className?: string }) {
       className={`relative flex h-8 w-[85px] items-center rounded-full border border-rust/60 bg-ink/60 px-1 font-mono text-[11px] font-medium transition-colors hover:border-amber/60 ${className}`}
     >
       <span
-        className={`absolute top-0.5 h-6 w-8 rounded-full bg-amber transition-transform duration-300 ease-out ${
-          lang === "fa" ? "translate-x-[35px]" : "translate-x-0"
+        className={`absolute top-1 bottom-1 w-[36px] rounded-full bg-amber transition-all duration-300 ${
+          lang === "fa" ? "left-[45px]" : "left-1"
         }`}
       />
       <span
@@ -29,9 +29,7 @@ export function LanguageToggle({ className = "" }: { className?: string }) {
         className={`z-10 flex-1 text-center transition-colors duration-300 ${
           lang === "fa" ? "text-ink" : "text-sand/70"
         }`}
-      >
-        FA
-      </span>
+      >FA</span>
     </button>
   );
 }

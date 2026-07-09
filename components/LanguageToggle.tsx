@@ -15,7 +15,7 @@ export function LanguageToggle({ className = "" }: { className?: string }) {
     >
       <span
         className={`absolute top-0.5 h-6 w-8 rounded-full bg-amber transition-transform duration-300 ease-out ${
-          lang === "fa" ? "translate-x-[32px]" : "translate-x-0"
+          lang === "fa" ? "translate-x-[35px]" : "translate-x-0"
         }`}
       />
       <span

@@ -39,7 +39,7 @@ export function Experience() {
                   aria-hidden
                 />
 
-                <div dir="ltr" className="mb-2 font-mono text-xs text-sand/45">
+                <div className="mb-2 font-mono text-xs text-sand/45">
                   commit {HASHES[item.id]} <span className="text-rust">·</span> {item.id}
                 </div>
 

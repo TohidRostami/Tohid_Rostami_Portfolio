@@ -1,0 +1,17 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder avatar">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34150F" />
+      <stop offset="100%" stop-color="#150C0C" />
+    </linearGradient>
+    <linearGradient id="mono" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EACEAA" />
+      <stop offset="100%" stop-color="#D39858" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)" />
+  <circle cx="200" cy="200" r="150" fill="none" stroke="#85431E" stroke-width="1" opacity="0.5" />
+  <circle cx="200" cy="200" r="122" fill="none" stroke="#85431E" stroke-width="1" opacity="0.35" />
+  <text x="200" y="228" text-anchor="middle" font-family="Arial, sans-serif" font-size="120" font-weight="700" fill="url(#mono)">TR</text>
+  <text x="200" y="300" text-anchor="middle" font-family="monospace" font-size="18" letter-spacing="2" fill="#D39858" opacity="0.85">&lt;/&gt;</text>
+</svg>

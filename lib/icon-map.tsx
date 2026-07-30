@@ -17,6 +17,7 @@ import {
   SiJest,
   SiSelenium,
   SiGithub,
+  SiNodedotjs
 } from "react-icons/si";
 import { FaJava } from "react-icons/fa6";
 
@@ -27,6 +28,7 @@ export const iconMap: Record<string, IconType> = {
   nuxt: SiNuxt,
   python: SiPython,
   django: SiDjango,
+  nodejs:SiNodedotjs,
   typescript: SiTypescript,
   javascript: SiJavascript,
   html5: SiHtml5,

@@ -36,6 +36,14 @@ export interface InfoLine {
   value: string;
 }
 
+export interface Project {
+  name: string;
+  link: string;
+  linkName: string;
+  description: string;
+  language: SkillItem[];
+}
+
 export interface SiteContent {
   meta: { title: string; description: string };
   nav: {
@@ -69,6 +77,11 @@ export interface SiteContent {
     heading: string;
     subheading: string;
     categories: SkillCategory[];
+  };
+  projects: {
+    name: string;
+    subheading: string;
+    items: Project[];
   };
   experience: {
     eyebrow: string;
@@ -153,7 +166,10 @@ const en: SiteContent = {
       { label: "name", value: "Tohid Rostami" },
       { label: "role", value: "Frontend (Mid) · Backend (Jr)" },
       { label: "based_in", value: "Iran" },
-      { label: "stack", value: "React · Next.js · Vue · Nuxt · Django" },
+      {
+        label: "stack",
+        value: "React · Next.js · Vue · Nuxt · Django · Node.js",
+      },
       { label: "status", value: "Open to new opportunities" },
     ],
   },
@@ -177,6 +193,7 @@ const en: SiteContent = {
         items: [
           { name: "Python", icon: "python" },
           { name: "Django", icon: "django" },
+          { name: "Node.js", icon: "nodejs" },
         ],
       },
       {
@@ -207,6 +224,36 @@ const en: SiteContent = {
           { name: "Tailwind CSS", icon: "tailwind" },
           { name: "Bootstrap", icon: "bootstrap" },
         ],
+      },
+    ],
+  },
+  projects: {
+    name: "My projects",
+    subheading: "My personal projects to showcase my skills.",
+    items: [
+      {
+        name: "Golgoon beauty shop",
+        link: "https://golgoonbeautyshop.vercel.app/",
+        linkName: "Visit Golgoon beauty shop website!",
+        description:
+          "Golgoon is a cosmetics store website that meets all the needs of an online store. This website is written in the NextJs programming language as a Fullstack Framework.",
+        language: [{ name: "Next.js", icon: "nextjs" }],
+      },
+      {
+        name: "Muscle build",
+        link: "https://musclebuild.vercel.app/",
+        linkName: "Visit Muscle build website!",
+        description:
+          "Muscle Build is a website in the sports sector that helps a trainer build their brand and run a professional business process, from registering students to providing a personalized program.",
+        language: [{ name: "Next.js", icon: "nextjs" }],
+      },
+      {
+        name: "Kian auto shop",
+        link: "https://kianautoshop.vercel.app/",
+        linkName: "Visit Kian auto shop website!",
+        description:
+          "Kian Car Store is a website in the car sales sector that helps business owners attract customers from all over the country by placing their cars in the store, taking advantage of the features of an online store, and not being limited to their city.",
+        language: [{ name: "Next.js", icon: "nextjs" }],
       },
     ],
   },
@@ -407,6 +454,36 @@ const fa: SiteContent = {
           { name: "Tailwind CSS", icon: "tailwind" },
           { name: "Bootstrap", icon: "bootstrap" },
         ],
+      },
+    ],
+  },
+  projects: {
+    name: "پروژه های من",
+    subheading: "پروژه های شخصی برای نمایش مهارت‌های من.",
+    items: [
+      {
+        name: "فروشگاه آرایشی گلگون",
+        link: "https://golgoonbeautyshop.vercel.app/",
+        linkName: "از فروشگاه آرایشی گاگون دیدن کنید!",
+        description:
+          "گلگون یک وب سایت فروشگاهی لوازم آرایشی است که تمامی نیازهای یک فروشگاه آنلاین را برطرف میکند. این وب سایت با زبان برنامه نویسی NextJs به عنوان یک Fullstack Framework نوشته شده است.",
+        language: [{ name: "Next.js", icon: "nextjs" }],
+      },
+      {
+        name: "ماسل بیلد",
+        link: "https://musclebuild.vercel.app/",
+        linkName: "از ماسل بیلد دیدن کنید!",
+        description:
+          "ماسل بیلد یک وب سایت در حوضه ورزشی است که به یک مربی کمک میکند برند خودش را بوجود بیاورد و یک روند کاری حرفه‌ای را پیش بگیرد. از ثبت نام شاگردان تا ارایه برنامه شخصی.",
+        language: [{ name: "Next.js", icon: "nextjs" }],
+      },
+      {
+        name: "فروشگاه خودرو کیان",
+        link: "https://kianautoshop.vercel.app/",
+        linkName: "از فروشگاه خودرو کیان دیدن کنید!",
+        description:
+          "فروشگاه خودرو کیان یک وب سایت در حوضه فروش خودرو هست که به صاحبان کسب و کار این کمک را میکند تا با قرار دادن خودروهای موجود در فروشگاه از سرار کشور مشتری جذب کنند و از امکانات یک فروشگاه آنلاین بهره ببرند و محدود به شهر خود نباشند.",
+        language: [{ name: "Next.js", icon: "nextjs" }],
       },
     ],
   },

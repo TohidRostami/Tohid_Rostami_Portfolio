@@ -240,11 +240,27 @@ const en: SiteContent = {
         language: [{ name: "Next.js", icon: "nextjs" }],
       },
       {
+        name: "Vaziri suit shop",
+        link: "https://vaziri.vercel.app/",
+        linkName: "Visit Vaziri suit shop website!",
+        description:
+          "Verizi is a clothing sales website that sells suits and provides everything an employer and customer need. It is written in the Nextjs programming language, which is used as a fullstack framework.",
+        language: [{ name: "Next.js", icon: "nextjs" }],
+      },
+      {
         name: "Muscle build",
         link: "https://musclebuild.vercel.app/",
         linkName: "Visit Muscle build website!",
         description:
           "Muscle Build is a website in the sports sector that helps a trainer build their brand and run a professional business process, from registering students to providing a personalized program.",
+        language: [{ name: "Next.js", icon: "nextjs" }],
+      },
+      {
+        name: "Chronora watch shop",
+        link: "https://chronorawatches.vercel.app/en",
+        linkName: "Visit Chronora watch shop website!",
+        description:
+          "chronora is a watch sales website where you can think about your options with infinite time and attention, and ultimately make the best choice for your wrist and style. It is written in the Nextjs programming language, which is used as a fullstack framework.",
         language: [{ name: "Next.js", icon: "nextjs" }],
       },
       {
@@ -470,11 +486,27 @@ const fa: SiteContent = {
         language: [{ name: "Next.js", icon: "nextjs" }],
       },
       {
+        name: "فروشگاه پوشاک وزیری",
+        link: "https://vaziri.vercel.app/",
+        linkName: "از فروشگاه پوشاک وزیری دیدن کنید!",
+        description:
+          "وریزی یک وب سایت فروش پوشاک هست که در زمینه فروش کت و شلوار فعالیت میکنه که هر آن چیزی که یک کارفرما و مشتری بهش احتیاج داره در اختیارشون قرار میده. با زبان برنامه نویسی Nextjs نوشته شده که به عنوان یک Fullstack framework  ازش استفاده شده.",
+        language: [{ name: "Next.js", icon: "nextjs" }],
+      },
+      {
         name: "ماسل بیلد",
         link: "https://musclebuild.vercel.app/",
         linkName: "از ماسل بیلد دیدن کنید!",
         description:
           "ماسل بیلد یک وب سایت در حوضه ورزشی است که به یک مربی کمک میکند برند خودش را بوجود بیاورد و یک روند کاری حرفه‌ای را پیش بگیرد. از ثبت نام شاگردان تا ارایه برنامه شخصی.",
+        language: [{ name: "Next.js", icon: "nextjs" }],
+      },
+      {
+        name: "فروشگاه ساعت کرونورا",
+        link: "https://chronorawatches.vercel.app/fa",
+        linkName: "ار فروشگاه ساعت کرونورا دیدن کنید!",
+        description:
+          "کرونورا یک وب سایت فروش ساعت هست که شما با ریزبینی و زمان ناحدود میتونید روی گزینه‌های مد نظرتون تفکر کنید و در انتها بهترین انتخاب رو برای مچ دست و استایلتون داشته باشید. با زبان برنامه نویسی Nextjs نوشته شده که به عنوان یک Fullstack framework  ازش استفاده شده.",
         language: [{ name: "Next.js", icon: "nextjs" }],
       },
       {
